@@ -9,26 +9,32 @@ redirect_from:
 
 {% include base_path %}
 
-Puedes descargar mi CV completo en inglés aquí: [📄 Download CV (PDF)](/files/CV_Jorge_Gaete.pdf)
+Descarga mi CV completo: [📄 CV en español (PDF)](/files/CV_Jorge_Gaete_ES.pdf) · [📄 CV in English (PDF)](/files/CV_Jorge_Gaete_EN.pdf)
 
 ---
 
 ## Formación Académica
 
-- **2025** — Clinical Research Fellow, *Centre for Addiction and Mental Health (CAMH)*, University of Toronto, Canadá
-- **2017** — Clinical Research Fellow en Psiquiatría Infantil y del Adolescente, *King's College London*, Reino Unido
-- **2015–2017** — Postdoctorado, *London School of Hygiene & Tropical Medicine (LSHTM)*, Reino Unido
-- **2005–2009** — PhD en Epidemiología Psiquiátrica, *University of Bristol*, Reino Unido
-- **2002–2004** — Magíster en Psicología Clínica Infanto-Juvenil, *Universidad de Chile*
+- **2009–2010** — Diplomado en Filosofía de la Medicina, *Universidad de los Andes*, Chile
+- **2005–2009** — PhD, *University of Bristol*, Reino Unido. Tesis: "The association between school bonding and smoking amongst adolescents in Chilean schools"
+- **2002–2005** — Magíster en Psicología, Mención Clínica Infanto-Juvenil, *Universidad de Chile*
 - **1999–2002** — Especialización en Psiquiatría de Adultos, *Universidad de Chile*
-- **1992–1999** — Médico Cirujano, *Pontificia Universidad Católica de Chile*
+- **1998** — Visiting Fellowship in Child and Adolescent Psychiatry, *Clínica Mayo*, Rochester MN, EE.UU.
+- **1991–1998** — Médico Cirujano, *Pontificia Universidad Católica de Chile*
 
 ---
 
 ## Posiciones Académicas
 
-- **2013–presente** — Profesor Titular, Escuela de Educación, *Universidad de los Andes*, Santiago, Chile
-- **2013–presente** — Director, *Centro de Investigación en Salud Mental Estudiantil (ISME)*, Universidad de los Andes
+- **2026–presente** — Investigador Adjunto, Línea 4 Bienestar y Salud Integral, *Centro BAND* (ANID/SCIA/CIN250046)
+- **2025** — Clinical Research Fellow, *Centre for Addiction and Mental Health (CAMH)*, University of Toronto, Canadá
+- **2022–presente** — Profesor Titular, Facultad de Educación, *Universidad de los Andes*
+- **2020–presente** — Director, *Centro de Investigación en Salud Mental Estudiantil (ISME)*, Universidad de los Andes
+- **2018–2019** — Jefe del Departamento de Salud Pública y Epidemiología, Facultad de Medicina, *Universidad de los Andes*
+- **2017** — Clinical Research Fellow en Psiquiatría Infantil y del Adolescente, *King's College London*, Reino Unido
+- **2015–2017** — Postdoctoral Research Fellow, *London School of Hygiene & Tropical Medicine*, Reino Unido
+- **2013–2022** — Profesor Asociado, *Universidad de los Andes*
+- **2012–2014** — Director de la Escuela de Psicología, *Universidad de los Andes*
 
 ---
 
@@ -55,15 +61,7 @@ Puedes descargar mi CV completo en inglés aquí: [📄 Download CV (PDF)](/file
 
 ## Proyectos de Investigación
 
-Más de 25 proyectos financiados por ANID (FONDECYT, FONDAP) y agencias internacionales (Wellcome Trust, Academy of Finland, entre otras).
-
----
-
-## Afiliaciones
-
-- Director, **Centro ISME**, Universidad de los Andes — [ismeuandes.cl](https://ismeuandes.cl)
-- Investigador, **Center for the Well-Being and Development of Adolescents and Children in the Digital Age (BAND)**, Santiago, Chile
-- Clinical Research Fellow (2025), **CAMH**, University of Toronto
+33 proyectos adjudicados, financiados por ANID (FONDECYT, Centros de Excelencia) y agencias nacionales e internacionales (Wellcome Trust, Academy of Finland, entre otras). [Ver proyectos →](/projects/)
 
 ---
 

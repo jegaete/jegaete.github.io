@@ -92,7 +92,7 @@ lang_alt: /
 
 <p><strong>Email:</strong> <a href="mailto:jgaete@uandes.cl">jgaete@uandes.cl</a><br>
 <strong>Postal address:</strong> School of Education, <a href="https://www.uandes.cl" target="_blank">Universidad de los Andes</a>, Monseñor Álvaro del Portillo 12455, Las Condes, Santiago, Chile.</p>
-<p><a href="/files/202606_EnglishCV_Jorge%20Gaete.pdf" target="_blank" style="display:inline-block;background:#2a5db0;color:#fff;padding:6px 14px;border-radius:4px;font-size:0.82rem;font-weight:600;text-decoration:none;">⬇ Download CV (PDF)</a></p>
+<p><a href="/files/CV_Jorge_Gaete_EN.pdf" target="_blank" style="display:inline-block;background:#2a5db0;color:#fff;padding:6px 14px;border-radius:4px;font-size:0.82rem;font-weight:600;text-decoration:none;">⬇ Download CV (PDF)</a> &nbsp; <a href="/files/CV_Jorge_Gaete_ES.pdf" target="_blank" style="display:inline-block;background:#2a5db0;color:#fff;padding:6px 14px;border-radius:4px;font-size:0.82rem;font-weight:600;text-decoration:none;">⬇ CV en español (PDF)</a></p>
 
 </div>
 
