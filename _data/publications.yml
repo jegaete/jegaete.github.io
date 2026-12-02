@@ -1,6 +1,30 @@
 # ARCHIVO GENERADO AUTOMÁTICAMENTE desde ORCID + Crossref.
 # No editar a mano: los cambios se sobrescriben. Para excluir o agregar
 # publicaciones, editar _data/publications_config.yml.
+- id: 234749040
+  year: '2026'
+  month: '11'
+  title: 'Social and Academic Fit and Substance Use in University Students: A Prospective Cohort Study'
+  journal: 'Substance Use: Research and Treatment'
+  doi: 10.1177/29768357261512114
+  source: orcid
+  apa: 'Manríquez-Robles, D., Romo, V., <strong>Gaete, J.</strong>, &amp; Araya, R. (2026). Social and Academic Fit and Substance Use in University Students: A Prospective Cohort Study. <em>Substance Use: Research and Treatment</em>, <em>20</em>, Article 29768357261512114. <a href="https://doi.org/10.1177/29768357261512114" target="_blank" rel="noopener">https://doi.org/10.1177/29768357261512114</a>'
+- id: 234416607
+  year: '2026'
+  month: '11'
+  title: 'Acceptability and feasibility of a universal online preventive intervention for depression and anxiety among university students: protocol of a pilot randomized controlled trial'
+  journal: Pilot and Feasibility Studies
+  doi: 10.1186/s40814-026-01975-8
+  source: orcid
+  apa: '<strong>Gaete, J.</strong>, Núñez, D., Romo, V., Ramírez, S., Barrera, F., &amp; Araya, R. (2026). Acceptability and feasibility of a universal online preventive intervention for depression and anxiety among university students: protocol of a pilot randomized controlled trial. <em>Pilot and Feasibility Studies</em>. <a href="https://doi.org/10.1186/s40814-026-01975-8" target="_blank" rel="noopener">https://doi.org/10.1186/s40814-026-01975-8</a>'
+- id: 233540763
+  year: '2026'
+  month: '10'
+  title: 'Traditional bullying and cyberbullying among schoolchildren in Chile: prevalence, socio-economic inequalities, and school contextual factors'
+  journal: BMC Public Health
+  doi: 10.1186/s12889-026-29752-5
+  source: orcid
+  apa: '<strong>Gaete, J.</strong>, Arhuis-Inca, W., Bazalar-Palacios, J., Ipanaque-Zapata, M., Carcamo, M., Valenzuela, D., &amp; Araya, R. (2026). Traditional bullying and cyberbullying among schoolchildren in Chile: prevalence, socio-economic inequalities, and school contextual factors. <em>BMC Public Health</em>. <a href="https://doi.org/10.1186/s12889-026-29752-5" target="_blank" rel="noopener">https://doi.org/10.1186/s12889-026-29752-5</a>'
 - id: 226979788
   year: '2026'
   month: 09
