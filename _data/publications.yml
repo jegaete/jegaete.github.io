@@ -1,6 +1,38 @@
 # ARCHIVO GENERADO AUTOMÁTICAMENTE desde ORCID + Crossref.
 # No editar a mano: los cambios se sobrescriben. Para excluir o agregar
 # publicaciones, editar _data/publications_config.yml.
+- id: 235732895
+  year: '2026'
+  month: '12'
+  title: 'Satisfaction and feasibility of an 8-week online Mindfulness Skills for Students programme among Chilean undergraduates: a pilot randomized controlled trial'
+  journal: BMC Psychology
+  doi: 10.1186/s40359-026-06041-9
+  source: orcid
+  apa: '<strong>Gaete, J.</strong>, Romo, V., Castellano, J., Nuñez, D., Langer, Á. I., Valdés, J. M., Christiansen, P. M., Lorca, G. A., Solorza, F. J., Díaz, F. J., Alvear, M., Hernandez, M. S., Tobar, V., Vera, M. I., &amp; Araya, R. (2026). Satisfaction and feasibility of an 8-week online Mindfulness Skills for Students programme among Chilean undergraduates: a pilot randomized controlled trial. <em>BMC Psychology</em>. <a href="https://doi.org/10.1186/s40359-026-06041-9" target="_blank" rel="noopener">https://doi.org/10.1186/s40359-026-06041-9</a>'
+- id: 235469692
+  year: '2026'
+  month: '12'
+  title: 'Psychometric Evaluation of the Short Mood and Feelings Questionnaire Among Adolescents in Chile: Evidence for Reliability, Validity, and Measurement Invariance'
+  journal: Child & Youth Care Forum
+  doi: 10.1007/s10566-026-10001-0
+  source: orcid
+  apa: 'Manríquez-Robles, D., Ramírez, S., Romo, V., Núñez, D., García-Huidobro, D., Valenzuela, V., Courtney, D., &amp; <strong>Gaete, J.</strong> (2026). Psychometric Evaluation of the Short Mood and Feelings Questionnaire Among Adolescents in Chile: Evidence for Reliability, Validity, and Measurement Invariance. <em>Child &amp; Youth Care Forum</em>. <a href="https://doi.org/10.1007/s10566-026-10001-0" target="_blank" rel="noopener">https://doi.org/10.1007/s10566-026-10001-0</a>'
+- id: 235869033
+  year: '2026'
+  month: '12'
+  title: 'Beyond Treatment Gaps: Adolescent Depressive and Anxiety Symptoms, Caregiver Reports, and Diagnostic History in a 14-Year Cohort'
+  journal: Healthcare
+  doi: 10.3390/healthcare14234225
+  source: orcid
+  apa: 'Manríquez-Robles, D., Olivera, M. P., Aedo, M., Manríquez, J., Henríquez-Valenzuela, F., Parada, H., Alvarado, R., <strong>Gaete, J.</strong>, &amp; Román-Urrestarazu, A. (2026). Beyond Treatment Gaps: Adolescent Depressive and Anxiety Symptoms, Caregiver Reports, and Diagnostic History in a 14-Year Cohort. <em>Healthcare</em>, <em>14</em>(23), 4225. <a href="https://doi.org/10.3390/healthcare14234225" target="_blank" rel="noopener">https://doi.org/10.3390/healthcare14234225</a>'
+- id: 234416607
+  year: '2026'
+  month: '12'
+  title: 'Acceptability and feasibility of a universal online preventive intervention for depression and anxiety among university students: protocol of a pilot randomized controlled trial'
+  journal: Pilot and Feasibility Studies
+  doi: 10.1186/s40814-026-01975-8
+  source: orcid
+  apa: '<strong>Gaete, J.</strong>, Núñez, D., Romo, V., Ramírez, S., Barrera, F., &amp; Araya, R. (2026). Acceptability and feasibility of a universal online preventive intervention for depression and anxiety among university students: protocol of a pilot randomized controlled trial. <em>Pilot and Feasibility Studies</em>, Article 354. <a href="https://doi.org/10.1186/s40814-026-01975-8" target="_blank" rel="noopener">https://doi.org/10.1186/s40814-026-01975-8</a>'
 - id: 234749040
   year: '2026'
   month: '11'
@@ -9,14 +41,6 @@
   doi: 10.1177/29768357261512114
   source: orcid
   apa: 'Manríquez-Robles, D., Romo, V., <strong>Gaete, J.</strong>, &amp; Araya, R. (2026). Social and Academic Fit and Substance Use in University Students: A Prospective Cohort Study. <em>Substance Use: Research and Treatment</em>, <em>20</em>, Article 29768357261512114. <a href="https://doi.org/10.1177/29768357261512114" target="_blank" rel="noopener">https://doi.org/10.1177/29768357261512114</a>'
-- id: 234416607
-  year: '2026'
-  month: '11'
-  title: 'Acceptability and feasibility of a universal online preventive intervention for depression and anxiety among university students: protocol of a pilot randomized controlled trial'
-  journal: Pilot and Feasibility Studies
-  doi: 10.1186/s40814-026-01975-8
-  source: orcid
-  apa: '<strong>Gaete, J.</strong>, Núñez, D., Romo, V., Ramírez, S., Barrera, F., &amp; Araya, R. (2026). Acceptability and feasibility of a universal online preventive intervention for depression and anxiety among university students: protocol of a pilot randomized controlled trial. <em>Pilot and Feasibility Studies</em>. <a href="https://doi.org/10.1186/s40814-026-01975-8" target="_blank" rel="noopener">https://doi.org/10.1186/s40814-026-01975-8</a>'
 - id: 233540763
   year: '2026'
   month: '10'
@@ -32,7 +56,7 @@
   journal: BMC Public Health
   doi: 10.1186/s12889-026-29442-2
   source: orcid
-  apa: <strong>Gaete, J.</strong>, Ramírez, S., Manríquez-Robles, D., &amp; Godoy, M. I. (2026). Validation of the substance use risk profile scale (SURPS) and associated factors among adolescents in Chile. <em>BMC Public Health</em>. <a href="https://doi.org/10.1186/s12889-026-29442-2" target="_blank" rel="noopener">https://doi.org/10.1186/s12889-026-29442-2</a>
+  apa: <strong>Gaete, J.</strong>, Ramírez, S., Manríquez-Robles, D., &amp; Godoy, M. I. (2026). Validation of the substance use risk profile scale (SURPS) and associated factors among adolescents in Chile. <em>BMC Public Health</em>, <em>26</em>(1), Article 3765. <a href="https://doi.org/10.1186/s12889-026-29442-2" target="_blank" rel="noopener">https://doi.org/10.1186/s12889-026-29442-2</a>
 - id: 227341633
   year: '2026'
   month: 09
@@ -40,7 +64,7 @@
   journal: Addiction Science & Clinical Practice
   doi: 10.1186/s13722-026-00721-y
   source: orcid
-  apa: Castellano, J., Cruz, A. G.-S., Castillo-Carniglia, Á., &amp; <strong>Gaete, J.</strong> (2026). Association between living arrangements and time to drop out in patients between 18 and 29 years of age, under treatment for substance abuse disorders in Chile, 2010–2019. <em>Addiction Science &amp; Clinical Practice</em>. <a href="https://doi.org/10.1186/s13722-026-00721-y" target="_blank" rel="noopener">https://doi.org/10.1186/s13722-026-00721-y</a>
+  apa: Castellano, J., Cruz, A. G.-S., Castillo-Carniglia, Á., &amp; <strong>Gaete, J.</strong> (2026). Association between living arrangements and time to drop out in patients between 18 and 29 years of age, under treatment for substance abuse disorders in Chile, 2010–2019. <em>Addiction Science &amp; Clinical Practice</em>, <em>21</em>(1), Article 93. <a href="https://doi.org/10.1186/s13722-026-00721-y" target="_blank" rel="noopener">https://doi.org/10.1186/s13722-026-00721-y</a>
 - id: 227234369
   year: '2026'
   month: 09
